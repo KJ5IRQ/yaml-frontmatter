@@ -4,7 +4,10 @@ build-backend="setuptools.build_meta"
 [project]
 name="yaml-frontmatter"
 version="0.1.0"
-requires-python=">=3.10"
+description="A dependency-free, read-only CLI for extracting simple key:value front matter from Markdown."
+license={text="MIT"}
+readme="README.md"
+requires-python=">=3.11"
 [project.scripts]
 yaml-frontmatter="yaml_frontmatter:main"
 [tool.setuptools]
