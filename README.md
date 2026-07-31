@@ -2,6 +2,8 @@
 
 A dependency-free, read-only CLI for extracting simple `key: value` front matter from Markdown.
 
+Requires Python 3.11 or later.
+
 ```sh
 python3 -m pip install .
 yaml-frontmatter README.md
